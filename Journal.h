@@ -1,3 +1,4 @@
+// Journal.h
 #ifndef JOURNAL_H
 #define JOURNAL_H
 

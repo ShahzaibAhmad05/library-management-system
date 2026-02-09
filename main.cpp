@@ -1,5 +1,5 @@
-// Library Management System - Demonstrates OOP concepts
-// Inheritance, Abstraction, Encapsulation, Polymorphism
+// main.cpp
+// Library Management System
 
 #include <iostream>
 #include <vector>
